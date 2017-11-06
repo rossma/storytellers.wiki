@@ -1,4 +1,4 @@
-# 1.0.0-beta.1
+# 1.0.0-alpha.1
 
 ## Planned release: December 2017
 * Story details screen
