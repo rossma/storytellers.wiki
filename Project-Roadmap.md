@@ -2,6 +2,9 @@
 
 ## Planned release: xxx xxxx
 * Filter stories by author
+* Init Story nav bar on creation and details
+** Chapters and pages
+* Add tests cases 
 
 # 1.0.0-alpha.1
 
