@@ -6,6 +6,7 @@
 * Add tests cases 
 * Allow user to set cover to story
 * deploy app to heroku server
+* refactor code to make use of components and reuse them in the different pages
 
 
 # 1.0.0-alpha.1
