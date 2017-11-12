@@ -5,7 +5,7 @@
 * Add tests cases 
 * Allow user to set cover to story
 * deploy app to heroku server
-* Add file upload for epub formats
+* Add file upload for epub formats and pdf
 
 # 1.0.0-alpha.1
 
