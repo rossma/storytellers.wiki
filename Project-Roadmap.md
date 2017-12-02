@@ -14,6 +14,6 @@
 * Edit and delete existing story
 * Init Story nav bar with chapters and pages on creation and details and allow user to add / remove chapters / pages. Move summary into left nav as well
 * refactor code to make use of components and reuse them in the different pages
-
+* apply vue-eslint-parser and update code to adhere to the recommended vue style guide
  
 
