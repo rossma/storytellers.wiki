@@ -9,13 +9,12 @@
 # 1.0.0-alpha.2
 
 ## Planned release: January 2018
-* xxx
+* Add ability to edit and delete existing story
 
 # 1.0.0-alpha.1
 
 ## Planned release: December 2017
 * Story details screen
-* Edit and delete existing story
 * Init Story nav bar with chapters and pages on creation and details and allow user to add / remove chapters / pages. Move summary into left nav as well
 * Refactor code to make use of components and reuse them in the different pages
 * Apply vue-eslint-parser and update code to adhere to the recommended vue style guide
