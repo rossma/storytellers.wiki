@@ -4,8 +4,12 @@
 * Filter stories by author
 * Add tests cases 
 * Allow user to set cover to story
-* Deploy app to heroku server
 * Add file upload for epub formats and pdf
+
+# 1.0.0-alpha.2
+
+## Planned release: January 2018
+* xxx
 
 # 1.0.0-alpha.1
 
@@ -17,4 +21,4 @@
 * Apply vue-eslint-parser and update code to adhere to the recommended vue style guide
 * Update Vue, NUXT and Vuetify (and all other dependencies) to latest versions 
 * Move all DB access into dedicated shared service classes
-
+* Deploy app to heroku server
