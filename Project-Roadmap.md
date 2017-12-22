@@ -10,6 +10,8 @@
 
 ## Planned release: January 2018
 * Add ability to edit and delete existing story
+* Add ability to add/edit/delete chapters
+* Add ability to add/edit/delete pages
 
 # 1.0.0-alpha.1
 
