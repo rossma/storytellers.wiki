@@ -8,6 +8,7 @@
 * Allow ability to create challenges / events
 * Invite others to collaborate in creating story
 * Allow users to like stories / pages
+* Allow ability to add tags to story
 
 # 1.0.0-alpha.2
 
