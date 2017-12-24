@@ -3,8 +3,11 @@
 ## Planned release: xxx xxxx
 * Filter stories by author
 * Add tests cases 
-* Allow user to set cover to story
 * Add file upload for epub formats and pdf
+* Allow ability to create groups (public/invite only) and have members join them
+* Allow ability to create challenges / events
+* Invite others to collaborate in creating story
+* Allow users to like stories / pages
 
 # 1.0.0-alpha.2
 
@@ -12,6 +15,8 @@
 * Add ability to edit and delete existing story
 * Add ability to add/edit/delete chapters
 * Add ability to add/edit/delete pages
+* Fix alert messages in pages
+* Allow user to set cover to story
 
 # 1.0.0-alpha.1
 
