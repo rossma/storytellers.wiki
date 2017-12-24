@@ -18,6 +18,7 @@
 * Add ability to add/edit/delete pages
 * Fix alert messages in pages
 * Allow user to set cover to story
+* In story details show image thumbnail and onclick display in dialog
 
 # 1.0.0-alpha.1
 
