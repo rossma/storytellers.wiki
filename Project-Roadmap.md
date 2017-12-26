@@ -9,6 +9,7 @@
 * Invite others to collaborate in creating story
 * Allow users to like stories / pages
 * Allow ability to add tags to story
+* Add appropriate indexes to Firestore database
 
 # 1.0.0-alpha.2
 
