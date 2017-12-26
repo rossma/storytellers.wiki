@@ -16,7 +16,7 @@
 * Add ability to edit and delete existing story
 * Add ability to add/edit/delete chapters
 * Add ability to add/edit/delete pages
-* Fix alert messages in pages
+* Fix alert messages in pages - allow children components to raise alerts and shown in parent
 * Allow user to set cover to story
 * In story details show image thumbnail and onclick display in dialog
 
