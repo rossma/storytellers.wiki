@@ -14,9 +14,10 @@
 # 1.0.0-alpha.2
 
 ## Planned release: January 2018
-* Add ability to edit and delete existing story
-* Add ability to add/edit/delete chapters
-* Add ability to add/edit/delete pages
+* Add ability to edit existing story
+* Add ability to add/edit chapters
+* Add ability to add/edit pages
+* Add ability to delete story and a firebase function to delete rows from all other tables referencing story and remove the uploaded files from storage for that story
 * Fix alert messages in pages - allow children components to raise alerts and shown in parent
 * Allow user to set cover to story
 * In story details show image thumbnail and onclick display in dialog
