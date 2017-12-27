@@ -17,7 +17,7 @@
 * Add ability to edit existing story
 * Add ability to add/edit chapters
 * Add ability to add/edit pages
-* Add ability to delete story and a firebase function to delete rows from all other tables referencing story and remove the uploaded files from storage for that story
+* Add ability to delete story and a firebase function to delete rows from all other tables referencing story and remove the uploaded files from storage for that story. Replace existing firebase functions with new project that handles multiples functions.
 * Fix alert messages in pages - allow children components to raise alerts and shown in parent
 * Allow user to set cover to story
 * In story details show image thumbnail and onclick display in dialog
