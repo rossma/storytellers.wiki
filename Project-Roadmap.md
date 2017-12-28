@@ -21,6 +21,7 @@
 * Fix alert messages in pages - allow children components to raise alerts and shown in parent
 * Allow user to set cover to story
 * In story details show image thumbnail and onclick display in dialog
+* Add remember me on sign in
 
 # 1.0.0-alpha.1
 
