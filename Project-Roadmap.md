@@ -12,7 +12,7 @@
 * Add appropriate indexes to Firestore database
 * Add the ability to delete individual pages and the uploaded documents related to it
 * Add the ability to delete individual chapters as well as the pages and the uploaded documents related to them
-* By default Firebase Auth persists authentication state as documented here: https://firebase.google.com/docs/auth/web/auth-state-persistence but I have code run on the server side in the authenticated.js middleware that checks if a session exists or if user is stored in session and if not a redirection is made to the login screen. I need to modify this so that we get the uid from firebase user in localstorage and use it to lookup existing user and save it in the session. Maybe. 
+* By default Firebase Auth persists authentication state as documented here: https://firebase.google.com/docs/auth/web/auth-state-persistence but I have code run on the server side in the authenticated.js middleware that checks if a session exists or if user is stored in session and if not a redirection is made to the login screen. I need to modify this, maybe store the user I save in the session in localstorage. 
 
 # 1.0.0-alpha.2
 
