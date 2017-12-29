@@ -10,6 +10,8 @@
 * Allow users to like stories / pages
 * Allow ability to add tags to story
 * Add appropriate indexes to Firestore database
+* Add the ability to delete individual pages and the uploaded documents related to it
+* Add the ability to delete individual chapters as well as the pages and the uploaded documents related to them
 
 # 1.0.0-alpha.2
 
