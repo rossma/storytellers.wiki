@@ -24,6 +24,7 @@
 * Add ability to delete story and a firebase function to delete rows from all other tables referencing story and remove the uploaded files from storage for that story. Replace existing firebase functions with new project that handles multiples functions.
 * Fix alert messages in pages - allow children components to raise alerts and shown in parent
 * In story details show image thumbnail and onclick display in dialog
+* Replace existing alerts logic with vue-notifications and mini-toastr so that we get rid of a lot of alert markup code in our pages and provide a plugin that handles displaying alerts
 
 # 1.0.0-alpha.1
 
