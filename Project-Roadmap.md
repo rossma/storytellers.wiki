@@ -17,7 +17,7 @@
 
 # 1.0.0-alpha.3
 
-## Planned release: January 2018
+## Planned release: February 2018
 * Add ability to add/edit chapters
 * Add ability to add/edit pages
 
