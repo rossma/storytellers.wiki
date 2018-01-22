@@ -10,8 +10,6 @@
 * Allow users to like stories / pages
 * Allow ability to add tags/keywords to story
 * Add appropriate indexes to Firestore database
-* Add the ability to delete individual pages and the uploaded documents related to it
-* Add the ability to delete individual chapters as well as the pages and the uploaded documents related to them
 * By default Firebase Auth persists authentication state as documented here: https://firebase.google.com/docs/auth/web/auth-state-persistence but I have code run on the server side in the authenticated.js middleware that checks if a session exists or if user is stored in session and if not a redirection is made to the login screen. I need to modify this, maybe store the user I save in the session in localstorage. 
 * Allow user to set cover to story in story details page
 * Add validation into file uploads (file size, image dimensions)
@@ -19,8 +17,8 @@
 # 1.0.0-alpha.3
 
 ## Planned release: February 2018
-* Add ability to add/edit chapters
-* Add ability to add/edit pages
+* Add ability to add/edit pages and the uploaded documents related to it
+* Add ability to add/edit chapters as well as the pages and the uploaded documents related to them
 
 # 1.0.0-alpha.2
 
