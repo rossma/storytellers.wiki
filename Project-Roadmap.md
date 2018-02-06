@@ -3,7 +3,6 @@
 ## Planned release: xxx xxxx
 * Filter stories by author and extend it so that on select of author anywhere in site shows public stories by author
 * Add tests cases 
-* Add file upload for epub formats and pdf
 * Allow ability to create groups (public/invite only) and have members join them
 * Allow ability to create challenges / events
 * Invite others to collaborate in creating story
@@ -20,6 +19,7 @@
 ## Planned release: March 2018
 * Move all firebase DAO classes from service folder into api folder
 * Refactor Vuex files from using classic mode to module mode
+* Add file upload for epub formats and pdf
 
 # 1.0.0-alpha.3
 
