@@ -15,6 +15,12 @@
 * Add links in Medium viewer to switch between images and words
 * Add next and previous arrows to quickly switch between pages in the Medium viewer
 
+# 1.0.0-alpha.4
+
+## Planned release: March 2018
+* Move all firebase DAO classes from service folder into api folder
+* Refactor Vuex files from using classic mode to module mode
+
 # 1.0.0-alpha.3
 
 ## Planned release: February 2018
