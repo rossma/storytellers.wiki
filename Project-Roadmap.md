@@ -11,7 +11,7 @@
 * Add appropriate indexes to Firestore database
 * Allow user to set cover to story in story details page
 * Add validation into file uploads (file size, image dimensions)
-* Add links in Medium viewer to switch between images and words
+* Add links and transitions in Medium viewer to switch between images and words
 * Add next and previous arrows to quickly switch between pages in the Medium viewer
 
 # 1.0.0-alpha.4
