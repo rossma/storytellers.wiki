@@ -19,6 +19,8 @@
 ## Planned release: March 2018
 * Move all firebase DAO classes from service folder into api folder
 * Refactor Vuex files from using classic mode to module mode
+* Refactor components so that they follow more closely the recommended style guide in Vue
+* Update dependencies to latest versions
 * Add file upload for epub formats and pdf
 
 # 1.0.0-alpha.3
