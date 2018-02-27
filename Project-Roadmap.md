@@ -13,6 +13,7 @@
 * Add validation into file uploads (file size, image dimensions)
 * Add links and transitions in Medium viewer to switch between images and words
 * Add next and previous arrows to quickly switch between pages in the Medium viewer
+* review Vue SFC to see if any components can be marked as functional components: https://vuejs.org/v2/guide/render-function.html#Functional-Components
 
 # 1.0.0-alpha.4
 
