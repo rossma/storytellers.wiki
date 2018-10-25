@@ -7,21 +7,23 @@
 * Allow ability to create challenges / events
 * Invite others to collaborate in creating story
 * Allow users to like stories / pages
-* Allow ability to add tags/keywords to story
+* Allow ability to add tags / keywords to story
 * Add appropriate indexes to Firestore database
+* Create script to easily rebuild Firestore database
 * Allow user to set cover to story in story details page
 * Add validation into file uploads (file size, image dimensions)
 * Add links and transitions in Medium viewer to switch between images and words
-* Add next and previous arrows to quickly switch between pages in the Medium viewer
+* Add next and previous arrows to quickly switch between pages in the Medium viewer (low priority for now)
 * review Vue SFC to see if any components can be marked as functional components: https://vuejs.org/v2/guide/render-function.html#Functional-Components
 
 # 1.0.0-alpha.4
 
-## Planned release: March 2018
+## Planned release: November 2018
 * Move all firebase DAO classes from service folder into api folder
 * Refactor Vuex files from using classic mode to module mode
 * Refactor components so that they follow more closely the recommended style guide in Vue
-* Update dependencies to latest versions
+* Update dependencies to latest versions, including NUXT 2.2, Vue 2.5.1, Webpack 4 and Vuetify, Vuex
+* Fix a number of bugs, and breaks due to version update
 * Add file upload for epub formats and pdf
 
 # 1.0.0-alpha.3
