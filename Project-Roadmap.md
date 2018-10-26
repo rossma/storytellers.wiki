@@ -22,8 +22,8 @@
 * Move all firebase DAO classes from service folder into api folder
 * Refactor Vuex files from using classic mode to module mode
    * set namespace to true
- * if need to call action in another module use namespace and set root to true
- * if need to reference the root state it is provided in context, using object destructuring you can define it in params { rootState }
+   * if need to call action in another module use namespace and set root to true
+   * if need to reference the root state it is provided in context, using object destructuring you can define it in params { rootState }
 * Refactor components so that they follow more closely the recommended style guide in Vue
 * Update dependencies to latest versions, including NUXT 2.2, Vue 2.5.1, Webpack 4 and Vuetify, Vuex
 * Fix a number of bugs, and breaks due to version update
@@ -47,10 +47,10 @@
 # 1.0.0-alpha.1
 
 ## Planned release: December 2017
-* Story details screen
-* Init Story nav bar with chapters and pages on creation and details and allow user to add / remove chapters / pages. Move summary into left nav as well
-* Refactor code to make use of components and reuse them in the different pages
-* Apply vue-eslint-parser and update code to adhere to the recommended vue style guide
-* Update Vue, NUXT and Vuetify (and all other dependencies) to latest versions 
-* Move all DB access into dedicated shared service classes
-* Deploy app to heroku server
+* [x] Story details screen
+* [x] Init Story nav bar with chapters and pages on creation and details and allow user to add / remove chapters / pages. Move summary into left nav as well
+* [x] Refactor code to make use of components and reuse them in the different pages
+* [x] Apply vue-eslint-parser and update code to adhere to the recommended vue style guide
+* [x] Update Vue, NUXT and Vuetify (and all other dependencies) to latest versions 
+* [x] Move all DB access into dedicated shared service classes
+* [x] Deploy app to heroku server
