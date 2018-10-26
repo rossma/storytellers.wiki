@@ -21,9 +21,9 @@
 ## Planned release: November 2018
 * Move all firebase DAO classes from service folder into api folder
 * Refactor Vuex files from using classic mode to module mode
-** set namespace to true
-** if need to call action in another module use namespace and set root to true
-** if need to reference the root state it is provided in context, using object destructuring you can define it in params { rootState }
+#* set namespace to true
+#* if need to call action in another module use namespace and set root to true
+#* if need to reference the root state it is provided in context, using object destructuring you can define it in params { rootState }
 * Refactor components so that they follow more closely the recommended style guide in Vue
 * Update dependencies to latest versions, including NUXT 2.2, Vue 2.5.1, Webpack 4 and Vuetify, Vuex
 * Fix a number of bugs, and breaks due to version update
