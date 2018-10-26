@@ -1,7 +1,7 @@
 # 1.0.0-alpha.x
 
 ## Planned release: xxx xxxx
-[ ] Filter stories by author and extend it so that on select of author anywhere in site shows public stories by author
+- [ ] Filter stories by author and extend it so that on select of author anywhere in site shows public stories by author
 [ ] Add tests cases 
 [ ] Allow ability to create groups (public/invite only) and have members join them
 [ ] Allow ability to create challenges / events
