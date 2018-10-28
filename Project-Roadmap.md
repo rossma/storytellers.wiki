@@ -29,6 +29,7 @@
 - [ ] Fix a number of bugs, and breaks due to version update
 - [ ] Add file upload for epub formats and pdf
 - [x] upgrade to firebase functions 2.1 and node 8 
+- [ ] update firebase functions to fix warnings and to use ES6 features
 
 # 1.0.0-alpha.3
 
