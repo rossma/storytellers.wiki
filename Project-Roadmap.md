@@ -28,6 +28,7 @@
 - [x] Update dependencies to latest versions, including NUXT 2.2, Vue 2.5.1, Webpack 4 and Vuetify, Vuex
 - [ ] Fix a number of bugs, and breaks due to version update
 - [ ] Add file upload for epub formats and pdf
+- [x] upgrade to firebase functions 2.1 and node 8 
 
 # 1.0.0-alpha.3
 
