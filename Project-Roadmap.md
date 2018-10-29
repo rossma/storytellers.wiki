@@ -14,7 +14,9 @@
 - [ ] Add validation into file uploads (file size, image dimensions)
 - [ ] Add links and transitions in Medium viewer to switch between images and words
 - [ ] Add next and previous arrows to quickly switch between pages in the Medium viewer (low priority for now)
-- [ ] review Vue SFC to see if any components can be marked as functional components: https://vuejs.org/v2/guide/render-function.html#Functional-Components
+- [ ] review Vue SFC to see if any components can be marked as functional components: https://vuejs.org/v2/guide/render-
+function.html#Functional-Components
+- [ ] Add a list of preview images for collaborations under the main story panel
 
 # 1.0.0-alpha.4
 
@@ -26,10 +28,13 @@
    * if need to reference the root state it is provided in context, using object destructuring you can define it in params { rootState }
 - [x] Refactor components so that they follow more closely the recommended style guide in Vue
 - [x] Update dependencies to latest versions, including NUXT 2.2, Vue 2.5.1, Webpack 4 and Vuetify, Vuex
-- [ ] Fix a number of bugs, and breaks due to version update
+- [x] Fix a number of bugs, and breaks due to version update
 - [ ] Add file upload for epub formats and pdf
 - [x] upgrade to firebase functions 2.1 and node 8 
 - [ ] update firebase functions to fix warnings and to use ES6 features
+- [x] default display state of medium viewer should be true
+- [ ] add additional icons to medium viewer to be able to switch between images and books and update the content window accordingly
+- [ ] update the story tabs component by...removing it. No longer have tabs only have an image and rearrange the image around the title and summary so that it is all in one panel
 
 # 1.0.0-alpha.3
 
