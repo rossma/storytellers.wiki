@@ -5,7 +5,9 @@
 - [ ] Add tests cases 
 - [ ] Allow ability to create groups (public/invite only) and have members join them
 - [ ] Allow ability to create challenges / events
-- [ ] Invite others to collaborate in creating story
+- [ ] Invite others to collaborate in creating story -- unlock a story
+- [ ] When you unlock a story you can set a time and date as for how long it stays open for
+- [ ] Add ability to lock a story so no more contributions can be made to it who is not the owner
 - [ ] Allow users to like stories / pages
 - [ ] Allow ability to add tags / keywords to story
 - [ ] Add appropriate indexes to Firestore database
