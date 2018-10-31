@@ -19,6 +19,7 @@
 - [ ] review Vue SFC to see if any components can be marked as functional components: https://vuejs.org/v2/guide/render-
 function.html#Functional-Components
 - [ ] Add a list of preview images for collaborations under the main story panel
+- [ ] change the page details page so that no more tabs but just image and card with summary and title to book 
 
 # 1.0.0-alpha.4
 
