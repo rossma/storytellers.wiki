@@ -20,6 +20,7 @@
 function.html#Functional-Components
 - [ ] Add a list of preview images for collaborations under the main story panel
 - [ ] change the page details page so that no more tabs but just image and card with summary and title to book 
+- [ ] if exits use the ebook cover when there is no image uploaded: https://groups.google.com/forum/#!searchin/epubjs/width%7Csort:date/epubjs/v99Ii2C3jc0/MYDsy00mCgAJ
 
 # 1.0.0-alpha.4
 
