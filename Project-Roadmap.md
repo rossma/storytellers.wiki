@@ -40,6 +40,7 @@ function.html#Functional-Components
 - [x] default display state of medium viewer should be true
 - [ ] add additional icons to medium viewer to be able to switch between images and books and update the content window accordingly
 - [ ] update the story tabs component by...removing it. No longer have tabs only have an image and rearrange the image around the title and summary so that it is all in one panel
+- [ ] fix todo bugs 
 
 # 1.0.0-alpha.3
 
