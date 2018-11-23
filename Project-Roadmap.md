@@ -22,6 +22,7 @@ function.html#Functional-Components
 - [ ] change the page details page so that no more tabs but just image and card with summary and title to book 
 - [ ] if exits use the ebook cover when there is no image uploaded: https://groups.google.com/forum/#!searchin/epubjs/width%7Csort:date/epubjs/v99Ii2C3jc0/MYDsy00mCgAJ
 - [ ] support upload pdf as well
+- [ ] fix problem with small images and generating thumbs...image becomes blurred
 
 # 1.0.0-alpha.4
 
