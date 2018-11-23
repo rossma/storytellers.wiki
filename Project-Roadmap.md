@@ -23,6 +23,7 @@ function.html#Functional-Components
 - [ ] if exits use the ebook cover when there is no image uploaded: https://groups.google.com/forum/#!searchin/epubjs/width%7Csort:date/epubjs/v99Ii2C3jc0/MYDsy00mCgAJ
 - [ ] support upload pdf as well
 - [ ] fix problem with small images and generating thumbs...image becomes blurred
+- [ ] media dialog shouldnt auto open when switching between pages / chapters
 
 # 1.0.0-alpha.4
 
