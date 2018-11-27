@@ -11,24 +11,22 @@
 - [ ] Allow users to like stories / pages
 - [ ] Allow ability to add tags / keywords to story
 - [ ] Add appropriate indexes to Firestore database
+   * this has already been done in some places as Firebase prompts whenever it thinks it needs and recommends following the link it publishes to add the index
 - [ ] Create script to easily rebuild Firestore database
-- [ ] Allow user to set cover to story in story details page
-- [ ] Add validation into file uploads (file size, image dimensions)
-- [ ] Add links and transitions in Medium viewer to switch between images and words
-- [ ] Add next and previous arrows to quickly switch between pages in the Medium viewer (low priority for now)
+   * partially done. Have npm command to export the database dont have one to import yet
 - [ ] review Vue SFC to see if any components can be marked as functional components: https://vuejs.org/v2/guide/render-
 function.html#Functional-Components
 - [ ] Add a list of preview images for collaborations under the main story panel
-- [ ] change the page details page so that no more tabs but just image and card with summary and title to book 
-- [ ] if exits use the ebook cover when there is no image uploaded: https://groups.google.com/forum/#!searchin/epubjs/width%7Csort:date/epubjs/v99Ii2C3jc0/MYDsy00mCgAJ
+https://groups.google.com/forum/#!searchin/epubjs/width%7Csort:date/epubjs/v99Ii2C3jc0/MYDsy00mCgAJ
 - [ ] support upload pdf as well
 - [ ] fix problem with small images and generating thumbs...image becomes blurred
-- [ ] media dialog shouldnt auto open when switching between pages / chapters
+- [ ] update firebase functions to use ES6 features
+- [ ] add pdf viewer and file upload
 
 # 1.0.0-alpha.4
 
 ## Planned release: November 2018
-- [ ]  Move all firebase DAO classes from service folder into api folder
+- [x]  Move all firebase DAO classes from service folder into api folder
 - [x] Refactor Vuex files from using classic mode to module mode
    * NUXT Implementations auto sets namespace to true
    * if need to call action in another module use namespace and set root to true in dispatch call
@@ -36,13 +34,14 @@ function.html#Functional-Components
 - [x] Refactor components so that they follow more closely the recommended style guide in Vue
 - [x] Update dependencies to latest versions, including NUXT 2.2, Vue 2.5.1, Webpack 4 and Vuetify, Vuex
 - [x] Fix a number of bugs, and breaks due to version update
-- [ ] Add file upload for epub formats and pdf
+- [x] Add file upload for epub formats
 - [x] upgrade to firebase functions 2.1 and node 8 
-- [ ] update firebase functions to fix warnings and to use ES6 features
 - [x] default display state of medium viewer should be true
-- [ ] add additional icons to medium viewer to be able to switch between images and books and update the content window accordingly
-- [ ] update the story tabs component by...removing it. No longer have tabs only have an image and rearrange the image around the title and summary so that it is all in one panel
-- [ ] fix todo bugs 
+- [x] add additional icons to medium viewer to be able to switch between images and books and update the content window accordingly
+- [x] update the story tabs component by...removing it. No longer have tabs only have an image
+- [x] Allow user to set cover to story in story details page
+- [x] Add validation into file uploads (file size, image dimensions)
+- [x] Add links and transitions in Medium viewer to switch between images and words
 
 # 1.0.0-alpha.3
 
