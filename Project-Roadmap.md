@@ -17,7 +17,6 @@
 - [ ] review Vue SFC to see if any components can be marked as functional components: https://vuejs.org/v2/guide/render-
 function.html#Functional-Components
 - [ ] Add a list of preview images for collaborations under the main story panel
-https://groups.google.com/forum/#!searchin/epubjs/width%7Csort:date/epubjs/v99Ii2C3jc0/MYDsy00mCgAJ
 - [ ] support upload pdf as well
 - [ ] fix problem with small images and generating thumbs...image becomes blurred
 - [ ] update firebase functions to use ES6 features
