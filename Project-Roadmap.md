@@ -22,6 +22,12 @@
 - [ ] add pdf viewer and file upload
 - [ ] connect.session() MemoryStore is not designed for production. Fix this
 
+# 1.0.0-alpha.5
+
+## Planned release: January 2019
+- [ ] connect.session() MemoryStore is not designed for production. Fix this
+- [ ] Access to XMLHttpRequest at 'https://aqueous-shelf-89370.herokuapp.com/api/login' from origin 'http://aqueous-shelf-89370.herokuapp.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+
 # 1.0.0-alpha.4
 
 ## Planned release: November 2018
