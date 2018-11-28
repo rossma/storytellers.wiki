@@ -22,6 +22,7 @@ https://groups.google.com/forum/#!searchin/epubjs/width%7Csort:date/epubjs/v99Ii
 - [ ] fix problem with small images and generating thumbs...image becomes blurred
 - [ ] update firebase functions to use ES6 features
 - [ ] add pdf viewer and file upload
+- [ ] connect.session() MemoryStore is not designed for production. Fix this
 
 # 1.0.0-alpha.4
 
