@@ -14,8 +14,7 @@
    * this has already been done in some places as Firebase prompts whenever it thinks it needs and recommends following the link it publishes to add the index
 - [ ] Create script to easily rebuild Firestore database
    * partially done. Have npm command to export the database dont have one to import yet
-- [ ] review Vue SFC to see if any components can be marked as functional components: https://vuejs.org/v2/guide/render-
-function.html#Functional-Components
+- [ ] review Vue SFC to see if any components can be marked as functional components: https://vuejs.org/v2/guide/render-function.html#Functional-Components
 - [ ] Add a list of preview images for collaborations under the main story panel
 - [ ] support upload pdf as well
 - [ ] fix problem with small images and generating thumbs...image becomes blurred
