@@ -12,7 +12,6 @@
 - [ ] Allow ability to add tags / keywords to story
 - [ ] Add appropriate indexes to Firestore database
    * this has already been done in some places as Firebase prompts whenever it thinks it needs and recommends following the link it publishes to add the index
-- [ ] Create script to easily rebuild Firestore database
    * partially done. Have npm command to export the database dont have one to import yet
 - [ ] review Vue SFC to see if any components can be marked as functional components: https://vuejs.org/v2/guide/render-function.html#Functional-Components
 - [ ] Add a list of preview images for collaborations under the main story panel
@@ -53,6 +52,9 @@
 - [x] Allow user to set cover to story in story details page
 - [x] Add validation into file uploads (file size, image dimensions)
 - [x] Add links and transitions in Medium viewer to switch between images and words
+- [x] Create script to easily rebuild Firestore database
+  * installed the node-firestore-backup to handle this
+  * https://github.com/steadyequipment/node-firestore-backup
 
 # 1.0.0-alpha.3
 
