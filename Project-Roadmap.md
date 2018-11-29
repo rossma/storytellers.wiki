@@ -21,6 +21,7 @@ the link it publishes to add the index
 - [ ] epub readers not responsive on mobile phone
 - [ ] fix problem with small images and generating thumbs...image becomes blurred
 - [ ] update firebase functions to use ES6 features
+- [ ] remove toastr and add own service that displays vuetify snackbox
 - [ ] Add tests cases 
 
 # 1.0.0-alpha.5
@@ -35,6 +36,8 @@ the link it publishes to add the index
 - [ ] trim email and passwords on login page before submitting form
 - [ ] prevent users from being able to add pages and chapters to stories where the story is not owned by them
 - [ ] Mark the upload button and epubviewer as functional components: https://vuejs.org/v2/guide/render-function.html#Functional-Components
+- [ ] add user profile summary to side bar drawer
+- [ ] add side bar state to vuex store
 
 # 1.0.0-alpha.4
 
