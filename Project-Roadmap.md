@@ -1,24 +1,29 @@
 # 1.0.0-alpha.x
 
 ## Planned release: xxx xxxx
-- [ ] Filter stories by author and extend it so that on select of author anywhere in site shows public stories by author
-- [ ] Add tests cases 
-- [ ] Allow ability to create groups (public/invite only) and have members join them
-- [ ] Allow ability to create challenges / events
-- [ ] Invite others to collaborate in creating story -- unlock a story
-- [ ] When you unlock a story you can set a time and date as for how long it stays open for
-- [ ] Add ability to lock a story so no more contributions can be made to it who is not the owner
+- [ ] Allow a users profile to be private or public
+- [ ] Allow for users to follow other users
+- [ ] Home page displays most recent stories by author
+  * have a link to the author in preview to show authors profile page and all their stories
+  * display stories of authors user follows
+  * display public stories
+  * display in order of date
 - [ ] Allow users to like stories / pages
 - [ ] Allow ability to add tags / keywords to story
-- [ ] Add appropriate indexes to Firestore database
-   * this has already been done in some places as Firebase prompts whenever it thinks it needs and recommends following the link it publishes to add the index
-   * partially done. Have npm command to export the database dont have one to import yet
-- [ ] review Vue SFC to see if any components can be marked as functional components: https://vuejs.org/v2/guide/render-function.html#Functional-Components
-- [ ] Add a list of preview images for collaborations under the main story panel
-- [ ] support upload pdf as well
+- [ ] Allow ability to create groups (public/invite only) and have members join them
+- [ ] Allow ability to create challenges / events
+- [ ] Invite others to collaborate in creating story
+  * Author should be able to edit a page attribute after it has been published by "unlocking" it. When this is done other users can upload media files for it. 
+  * Authors can choose to lock a page once unlocked preventing anymore users collaborating
+  * When you unlock a story you can also set a time and date as for how long it stays open for -- useful for when creating events / challenges?
+the link it publishes to add the index
+- [ ] Add a list of preview images for collaborations under the main story page panel
+- [ ] support upload pdf for book 
+- [ ] epub readers not responsive on mobile phone
 - [ ] fix problem with small images and generating thumbs...image becomes blurred
 - [ ] update firebase functions to use ES6 features
-- [ ] on publishing story allow user to select whether or not they allow for collaboration
+- [ ] review Vue SFC to see if any components can be marked as functional components: https://vuejs.org/v2/guide/render-function.html#Functional-Components
+- [ ] Add tests cases 
 
 # 1.0.0-alpha.5
 
@@ -55,6 +60,8 @@
 - [x] Create script to easily rebuild Firestore database
   * installed the node-firestore-backup to handle this
   * https://github.com/steadyequipment/node-firestore-backup
+- [x] Add appropriate indexes to Firestore database
+   * this has already been done in some places as Firebase prompts whenever it thinks it needs and recommends following 
 
 # 1.0.0-alpha.3
 
