@@ -31,7 +31,6 @@ the link it publishes to add the index
   * https://github.com/expressjs/session#compatible-session-stores
   * memcache seems to fit for my purposes and seems easy enough to setup in heroku
   * https://devcenter.heroku.com/articles/expressjs-memcache#adding-caching-to-express
-- [ ] Access to XMLHttpRequest at 'https://aqueous-shelf-89370.herokuapp.com/api/login' from origin 'http://aqueous-shelf-89370.herokuapp.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.
 - [ ] add pdf viewer and file upload
 - [ ] trim email and passwords on login page before submitting form
 - [ ] prevent users from being able to add pages and chapters to stories where the story is not owned by them
