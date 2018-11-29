@@ -18,7 +18,6 @@
   * When you unlock a story you can also set a time and date as for how long it stays open for -- useful for when creating events / challenges?
 the link it publishes to add the index
 - [ ] Add a list of preview images for collaborations under the main story page panel
-- [ ] support upload pdf for book 
 - [ ] epub readers not responsive on mobile phone
 - [ ] fix problem with small images and generating thumbs...image becomes blurred
 - [ ] update firebase functions to use ES6 features
