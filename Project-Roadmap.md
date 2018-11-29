@@ -19,14 +19,20 @@
 - [ ] support upload pdf as well
 - [ ] fix problem with small images and generating thumbs...image becomes blurred
 - [ ] update firebase functions to use ES6 features
-- [ ] add pdf viewer and file upload
-- [ ] connect.session() MemoryStore is not designed for production. Fix this
+- [ ] on publishing story allow user to select whether or not they allow for collaboration
 
 # 1.0.0-alpha.5
 
 ## Planned release: January 2019
-- [ ] connect.session() MemoryStore is not designed for production. Fix this
+- [ ] connect.session() MemoryStore is not designed for production. 
+  * need to choose a session store
+  * https://github.com/expressjs/session#compatible-session-stores
+  * memcache seems to fit for my purposes and seems easy enough to setup in heroku
+  * https://devcenter.heroku.com/articles/expressjs-memcache#adding-caching-to-express
 - [ ] Access to XMLHttpRequest at 'https://aqueous-shelf-89370.herokuapp.com/api/login' from origin 'http://aqueous-shelf-89370.herokuapp.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource.
+- [ ] add pdf viewer and file upload
+- [ ] trim email and passwords on login page before submitting form
+- [ ] prevent users from being able to add pages and chapters to stories where the story is not owned by them
 
 # 1.0.0-alpha.4
 
