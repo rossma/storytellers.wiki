@@ -38,7 +38,6 @@ the link it publishes to add the index
 - [ ] Mark the upload button and epubviewer as functional components: https://vuejs.org/v2/guide/render-function.html#Functional-Components
 - [ ] add user profile summary to side bar drawer
 - [ ] add side bar state to vuex store
-- [ ] rename vuex module classes to include .module in name, i.e. auth.module.js
 
 # 1.0.0-alpha.4
 
