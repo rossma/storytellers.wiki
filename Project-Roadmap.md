@@ -23,15 +23,15 @@ the link it publishes to add the index
 - [ ] update firebase functions to use ES6 features
 - [ ] remove toastr and add own service that displays vuetify snackbox
 - [ ] Add tests cases 
+- [x] connect.session() MemoryStore is not designed for production. 
+  * For my purposes I can ignore this but to use in production I would need to choose a session store.
+  * https://github.com/expressjs/session#compatible-session-stores
+  * memcache seems to fit for my purposes and seems easy enough to setup in heroku. To add an addon (even if free) in Heroku I need to verify my account by adding a credit card details. 
+  * https://devcenter.heroku.com/articles/expressjs-memcache#adding-caching-to-express
 
 # 1.0.0-alpha.5
 
 ## Planned release: January 2019
-- [ ] connect.session() MemoryStore is not designed for production. 
-  * need to choose a session store
-  * https://github.com/expressjs/session#compatible-session-stores
-  * memcache seems to fit for my purposes and seems easy enough to setup in heroku
-  * https://devcenter.heroku.com/articles/expressjs-memcache#adding-caching-to-express
 - [ ] add pdf viewer and file upload
 - [ ] trim email and passwords on login page before submitting form
 - [ ] prevent users from being able to add pages and chapters to stories where the story is not owned by them
