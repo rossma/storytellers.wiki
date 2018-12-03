@@ -4,5 +4,8 @@ The project is divided into two separate modules:
 * UI - Frontend javascript web components
 * Backend - Backend javascript node.js functions
 
+## [Features](https://github.com/rossma/storytellers/wiki/features)
+A list of features and use cases for the Storytellers application.
+
 ## [Project Roadmap](https://github.com/rossma/storytellers/wiki/project-roadmap)
 Storytellers project roadmap.
