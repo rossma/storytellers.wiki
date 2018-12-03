@@ -8,6 +8,7 @@ Ultimately anyone who enjoys creative works, who wants to raise their profile as
 * Animators
 * Film makers
 * Teachers
+* Students
 
 # Story categories
 
