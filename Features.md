@@ -1,5 +1,14 @@
-# Target Users
+# Motivation behind Storytellers
+* Ever had an idea for a story that you thought would make a great book but didn't have the right skill to put it into words that would make for a good book?
+* Do you have a great story that would be great as a kids illustrative book but don't have the skill to create the beautiful images that would turn your idea into life?
+* Are you passionate about art and drawing characters that would suit comic books but haven't been inspired by any great story ideas?
+* Are you skilled with animation and want to showcase your works for a large audience?
+* Do you have a draft to a short film and you know if you did it yourself it would take a life time to achieve? 
+* Are you a write wanting to reach a larger audience and to get more people to read your story?
+* Storytellers is a platform that connects creative artists on a single idea turning dreams into reality where ambitious goals become easily achievable.
+* These are only a few justifications for such an application and the possibilities are extensive.    
 
+# Target Users
 Ultimately anyone who enjoys creative works, who wants to raise their profile as a creative artist or who wants to grow their fan base:
 
 * Writers
@@ -11,7 +20,6 @@ Ultimately anyone who enjoys creative works, who wants to raise their profile as
 * Students
 
 # Story categories
-
 Any story format and medium should be supported so that we have freedom of expression within a creative model. 
 
 * Poetry
@@ -33,16 +41,9 @@ Any story format and medium should be supported so that we have freedom of expre
 * Advertising
 
 # Collaboration
-
 Storytellers is means for creators to showcase their creative works and to increase their profile but also at the heart of it Storytellers encourages users to participate and collaborate together in projects in order to increase productivity, to achieve goals always dreaming of but never reaching, to form new friendships with like minded people, to push the boundaries of creative ideas and making these stories available to a large audience base to critique and to enjoy. 
 
 Together users with different skills have a platform where they can work together on a project to produce a truly original, personal, creative idea.  
-
-# Revenue and reward
-* Crowdfunding
-* Publishing
-* Event awards
-* Commission based projects
 
 # Education
 Schools, libraries, book clubs can register on the website and use as a platform to encourage learning and growth within the creative arts. 
@@ -52,19 +53,28 @@ Schools, libraries, book clubs can register on the website and use as a platform
 * A story for an existing book can be created with just a background text and cover image, scholar can then critique the story by uploading their case study or review about the particular book.
 
 # Social Networking
-Followers
-Business profile 
+* Storytellers is a platform that naturally grows your network and raise your profile as a creative artist
+* Discover new artists and new ideas by following other users and story creators
+* Create a project either on own or in collaboration with other users and invite sponsorship of your project through crowdfunding
+* Open your account for requests to receive commission based projects.
 
-# Publishing
+# Publishing, revenue and rewards
+* Compose your story through submitted collaboration to produce a completed publish-ready story to view online.
+* Fully customised story home page.
+* Ability to share with followers and friends on various social media applications.
+* Provide options to link to 3rd-party providers capable of printing books and selling online and to distribute  content to the consumer.
 
-# Technology
+* Crowdfunding
+* Publishing
+* Event awards
+* Commission based projects
 
-# Personalised 
-
-User's should be able to fully customise and create a home page for their story and the ability to share with followers and friends on various social media applications.
- 
 # What makes this idea unique?
 
-# Potential user growth?
+# Potential user's growth?
 
+# Technology
+* Based on modern web technology that is responsive, progressive, scalable, distributable and secure.
+* Cloud computing architecture.
+* Even though the web application would work nicely on Android and iOS devices it would make sense to develop supported applications for these devices
 
