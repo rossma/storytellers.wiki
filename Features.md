@@ -1,10 +1,12 @@
 # Motivation behind Storytellers
-* Ever had an idea for a story that you thought would make a great book but didn't have the right skill to put it into words that would make for a good book?
+* Ever had an idea for a story that you thought would make a great book but didn't have the right skill to put it into words?
 * Do you have a great story that would be great as a kids illustrative book but don't have the skill to create the beautiful images that would turn your idea into life?
 * Are you passionate about art and drawing characters that would suit comic books but haven't been inspired by any great story ideas?
+* Is your hobby writing poetry but none of your close friends share your passion?
 * Are you skilled with animation and want to showcase your works for a large audience?
 * Do you have a draft to a short film and you know if you did it yourself it would take a life time to achieve? 
-* Are you a write wanting to reach a larger audience and to get more people to read your story?
+* Are you a writer wanting to reach a larger audience and to get more people to read your story?
+* Do you have unique way with words and do you come up with funny quotes that you would love to get published?
 * Storytellers is a platform that connects creative artists on a single idea turning dreams into reality where ambitious goals become easily achievable.
 * These are only a few justifications for such an application and the possibilities are extensive.    
 
