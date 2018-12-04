@@ -70,10 +70,6 @@ Schools, libraries, book clubs can register on the website and use as a platform
 * Receive professional criticism, users can pay professional writers to critique their work and to give them advice on their story.
 * Anyone can create an event or a challenge and in so doing could also offer rewards and prizes for the story that received the most positive reviews.
 
-# What makes this idea unique?
-
-# Potential user's growth?
-
 # Technology
 * Based on modern web technology that is responsive, progressive, scalable, distributable and secure.
 * Cloud computing architecture.
