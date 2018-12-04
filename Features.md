@@ -27,9 +27,9 @@ Any story format and medium should be supported so that we have freedom of expre
 * Poetry
 * Novels
 * Short stories
-* Children's books
+* Children books and illustrations
 * Comic strips
-* Comic books
+* Comic books and Graphic novels
 * Story boards
 * Cartoons
 * Audio books
@@ -39,6 +39,8 @@ Any story format and medium should be supported so that we have freedom of expre
 * Documentaries
 * Diaries
 * Meme's
+* Educational books
+* Biographies
 * Journalism
 * Advertising
 
