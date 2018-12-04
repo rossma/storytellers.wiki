@@ -65,11 +65,10 @@ Schools, libraries, book clubs can register on the website and use as a platform
 * Fully customised story home page.
 * Ability to share with followers and friends on various social media applications.
 * Provide options to link to 3rd-party providers capable of printing books and selling online and to distribute  content to the consumer.
-
-* Crowdfunding
-* Publishing
-* Event awards
-* Commission based projects
+* Enable your account to be open to receive commissions and requests for private work.
+* Create a crowdfunding project and invite followers to contribute towards your idea.
+* Receive professional criticism, users can pay professional writers to critique their work and to give them advice on their story.
+* Anyone can create an event or a challenge and in so doing could also offer rewards and prizes for the story that received the most positive reviews.
 
 # What makes this idea unique?
 
