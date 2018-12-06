@@ -33,11 +33,11 @@ the link it publishes to add the index
 
 ## Planned release: January 2019
 - [ ] add pdf viewer and file upload
-- [ ] trim email and passwords on login page before submitting form
-- [ ] prevent users from being able to add pages and chapters to stories where the story is not owned by them
+- [x] trim email and passwords on login page before submitting form
+- [x] prevent users from being able to add pages and chapters to stories where the story is not owned by them
 - [ ] Mark the upload button and epubviewer as functional components: https://vuejs.org/v2/guide/render-function.html#Functional-Components
-- [ ] add user profile summary to side bar drawer
-- [ ] add side bar state to vuex store
+- [x] add user profile summary to side bar drawer
+- [x] add side bar state to vuex store
 
 # 1.0.0-alpha.4
 
