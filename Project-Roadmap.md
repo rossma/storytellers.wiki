@@ -39,6 +39,7 @@ the link it publishes to add the index
 - [x] add user profile summary to side bar drawer
 - [x] add side bar state to vuex store
 - [x] add firebase-admin to the server bundle of the app and refactor the server middleware so that on page reload the server code would validate the token in cookie using firebase admin and set the user in vuex store. This requires configuring webpack settings in nuxt.config so that firebase code is different depending on if called from web (firebase app) or from server (firebase admin).  
+- [ ] Configure pages to be prefetched instead of everything loading first time: https://github.com/nuxt/nuxt.js/issues/1838
 
 # 1.0.0-alpha.4
 
