@@ -1,4 +1,4 @@
-A reference page to links I have found useful and possibly would need at some future date
+A reference page to links I have found useful and possibly would need at some future date and also a place to record concepts and design decisions.
 
 ## Server Side Rendering
 * NUXT docs has a diagram showing what is called when a request is made to the server:
