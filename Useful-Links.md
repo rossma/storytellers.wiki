@@ -1,5 +1,12 @@
 A reference page to links I have found useful and possibly would need at some future date
 
+## Server Side Rendering
+* NUXT docs has a diagram showing what is called when a request is made to the server:
+   https://nuxtjs.org/guide#schema
+* Vue also has a lifecycle diagram:
+   https://vuejs.org/v2/guide/instance.html#Lifecycle-Diagram
+* When a page is rendered on the server it could try and make some API calls to other systems depending on how the page is coded. I have a server middleware function that is triggered on reloading the page. This will check to see if the user is still authenticate. I validate the token and if valid I save the UID in the store. I really need the user from DB saved in store as well but I let the client handle this as I don't want the server to be doing this for every request. Therefore when needed I load the user from the DB and save in the store using a MIXIN. But if I put this logic in the created hook then this code is going to try run on the server anyway. You need to put your code you only want running on the client in hooks that are called after the created hook, example beforeMount, mounted, etc. 
+
 ## Client / Server
 * Make API calls from client and server 
   - https://www.npmjs.com/package/isomorphic-fetch
