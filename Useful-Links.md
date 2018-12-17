@@ -32,8 +32,7 @@ Side effects:
 ## Sensitive Data
 You don't want to commit sensitive data to your Git repo or store within your client libs but how do you deploy sensitive data to your server, for example on Heroku? Currently the backend and ui both reference service account permissions used within firebase-admin. Why does ui need this? It only uses it in the server bundle for server side middleware that is used on page reload to check users authentication status. 
 * never commit the service account key to git
-* use environment variables and set these locally and within Heroku, example:
-  - "private_key": process.env.FIREBASE_PRIVATE_KEY
+* use environment variables and set these locally and within Heroku, as explained here: https://firebase.google.com/docs/functions/config-env
 
 ## Performance Test Tools
 * Lighthouse - https://developers.google.com/web/tools/lighthouse/
