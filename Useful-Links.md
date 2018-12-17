@@ -13,6 +13,21 @@ A reference page to links I have found useful and possibly would need at some fu
 * Axios can also
   - https://www.axios.com/
 
+## Functional Components
+https://vuejs.org/v2/guide/render-function.html#Functional-Components
+Functional components are stateless (no reactive data) and instanceless (no this context), very much only functions with some props, i.e.:
+* don't manage any state
+* don't watch any state passed to it
+* have no lifecycle methods
+
+Advantages:
+* Cheaper to render
+* Good for wrapper components:
+  - Programmatically choose one of several other components to delegate to
+  - Manipulate children, props, or data before passing them on to a child component
+
+Side effects:
+* Don't show up in Vue dev tools component tree
 
 ## Performance Test Tools
 * Lighthouse - https://developers.google.com/web/tools/lighthouse/
