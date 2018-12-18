@@ -13,6 +13,10 @@ A reference page to links I have found useful and possibly would need at some fu
 * Axios can also
   - https://www.axios.com/
 
+## Slots
+https://vuejs.org/v2/guide/components-slots.html#ad
+TODO...add some examples
+
 ## Functional Components
 https://vuejs.org/v2/guide/render-function.html#Functional-Components
 Functional components are stateless (no reactive data) and instanceless (no this context), very much only functions with some props, i.e.:
@@ -28,6 +32,10 @@ Advantages:
 
 Side effects:
 * Don't show up in Vue dev tools component tree
+
+## NUXT asyncData and fetch methods
+* asyncData - https://nuxtjs.org/api/
+* fetch - https://nuxtjs.org/api/pages-fetch
 
 ## Sensitive Data
 You don't want to commit sensitive data to your Git repo or store within your client libs but how do you deploy sensitive data to your server, for example on Heroku? Currently the backend and ui both reference service account permissions used within firebase-admin. Why does ui need this? It only uses it in the server bundle for server side middleware that is used on page reload to check users authentication status. 
