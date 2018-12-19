@@ -60,8 +60,9 @@ the link it publishes to add the index
 - [x] Add validation into file uploads (file size, image dimensions)
 - [x] Add links and transitions in Medium viewer to switch between images and words
 - [x] Create script to easily rebuild Firestore database
-  * installed the node-firestore-backup to handle this
+  * install either the node-firestore-backup module or firestore-import-export to handle this
   * https://github.com/steadyequipment/node-firestore-backup
+  * https://github.com/jloosli/node-firestore-import-export
 - [x] Add appropriate indexes to Firestore database
    * this has already been done in some places as Firebase prompts whenever it thinks it needs and recommends following 
 
