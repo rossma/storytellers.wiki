@@ -45,6 +45,18 @@ You don't want to commit sensitive data to your Git repo or store within your cl
 * More info:
  - https://firebase.google.com/docs/functions/config-env
 
+## Firestore backup and restore
+Install either the node-firestore-backup module or firestore-import-export to handle this
+  * https://github.com/steadyequipment/node-firestore-backup
+  * https://github.com/jloosli/node-firestore-import-export
+Example using firestore-import-export:
+
+`sudo npm install -g node-firestore-import-export`
+
+`firestore-export --accountCredentials <path_to_service-account-credentials.json> --backupFile <path_to_backup_file.json> --prettyPrint`
+
+`firestore-import --accountCredentials <path_to_service-account-credentials.json> --backupFile <path_to_backup_file.json> --prettyPrint`
+
 ## Performance Test Tools
 * Lighthouse - https://developers.google.com/web/tools/lighthouse/
 * Webpage Test - https://www.webpagetest.org/
