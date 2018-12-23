@@ -41,8 +41,9 @@ the link it publishes to add the index
 - [ ] Configure pages to be prefetched instead of everything loading first time: https://github.com/nuxt/nuxt.js/issues/1838
 - [ ] convert all event names to kebab-case. https://vuejs.org/v2/guide/components-custom-events.html
    V-on event listeners inside DOM templates will be automatically transformed to lowercase (due to HTML’s case-insensitivity), so v-on:myEvent would become v-on:myevent – making myEvent impossible to listen to.
-- [ ] Add like button to pages
-- [ ] Add comments dialog to pages
+- [x] Add like button to pages
+- [x] Add comments dialog to pages
+- [ ] Add author profile page
 
 # 1.0.0-alpha.4
 
