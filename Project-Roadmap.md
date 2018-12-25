@@ -44,7 +44,7 @@ the link it publishes to add the index
    V-on event listeners inside DOM templates will be automatically transformed to lowercase (due to HTML’s case-insensitivity), so v-on:myEvent would become v-on:myevent – making myEvent impossible to listen to.
 - [x] Add like button to pages
 - [x] Add comments dialog to pages
-- [ ] Add author profile page
+- [x] Add author profile page
 
 # 1.0.0-alpha.4
 
