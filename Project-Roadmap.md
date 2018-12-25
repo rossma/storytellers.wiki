@@ -28,6 +28,7 @@ the link it publishes to add the index
   * https://github.com/expressjs/session#compatible-session-stores
   * memcache seems to fit for my purposes and seems easy enough to setup in heroku. To add an addon (even if free) in Heroku I need to verify my account by adding a credit card details. 
   * https://devcenter.heroku.com/articles/expressjs-memcache#adding-caching-to-express
+- [ ] Add listener in Functions that updates all collections when common fields like user display name changes
 
 # 1.0.0-alpha.5
 
