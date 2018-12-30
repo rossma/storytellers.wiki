@@ -60,3 +60,12 @@ Example using firestore-import-export:
 ## Performance Test Tools
 * Lighthouse - https://developers.google.com/web/tools/lighthouse/
 * Webpage Test - https://www.webpagetest.org/
+
+## Logger
+You can use the following module for enabling debugging:
+https://www.npmjs.com/package/debug
+* Configure using environment variables
+* Can add to dotenv files too
+* Examples: DEBUG=app* 
+  - this would enable debugging for all loggers whose names start with app:*
+* Config is stored in localStorage so if you make changes to it be sure to clear out localStorage or follow instructions outlined in homepage of module 
