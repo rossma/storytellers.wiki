@@ -45,6 +45,7 @@ the link it publishes to add the index
 - [x] Add like button to pages
 - [x] Add comments dialog to pages
 - [x] Add author profile page
+- [ ] Replace console.log with npm debug module: https://github.com/visionmedia/debug
 
 # 1.0.0-alpha.4
 
