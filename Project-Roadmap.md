@@ -3,12 +3,6 @@
 ## Planned release: xxx xxxx
 - [ ] Allow a users profile to be private or public
 - [ ] Allow for users to follow other users
-- [ ] Home page displays most recent stories by author
-  * have a link to the author in preview to show authors profile page and all their stories
-  * display stories of authors user follows
-  * display public stories
-  * display in order of date
-- [ ] Allow users to like stories / pages
 - [ ] Allow ability to add tags / keywords to story
 - [ ] Allow ability to create groups (public/invite only) and have members join them
 - [ ] Allow ability to create challenges / events
@@ -18,7 +12,6 @@
   * When you unlock a story you can also set a time and date as for how long it stays open for -- useful for when creating events / challenges?
 the link it publishes to add the index
 - [ ] Add a list of preview images for collaborations under the main story page panel
-- [ ] epub readers not responsive on mobile phone
 - [ ] fix problem with small images and generating thumbs...image becomes blurred
 - [ ] update firebase functions to use ES6 features
 - [ ] remove toastr and add own service that displays vuetify snackbox
@@ -28,7 +21,8 @@ the link it publishes to add the index
   * https://github.com/expressjs/session#compatible-session-stores
   * memcache seems to fit for my purposes and seems easy enough to setup in heroku. To add an addon (even if free) in Heroku I need to verify my account by adding a credit card details. 
   * https://devcenter.heroku.com/articles/expressjs-memcache#adding-caching-to-express
-- [ ] Add listener in Functions that updates all collections when common fields like user display name changes
+- [ ] Add listener in backend functions project that updates all collections when common fields like user display name changes
+- [ ] Configure pages to be prefetched instead of everything loading first time: https://github.com/nuxt/nuxt.js/issues/1838
 
 # 1.0.0-alpha.5
 
@@ -39,7 +33,6 @@ the link it publishes to add the index
 - [x] add user profile summary to side bar drawer
 - [x] add side bar state to vuex store
 - [x] add firebase-admin to the server bundle of the app and refactor the server middleware so that on page reload the server code would validate the token in cookie using firebase admin and set the user in vuex store. This requires configuring webpack settings in nuxt.config so that firebase code is different depending on if called from web (firebase app) or from server (firebase admin).  
-- [ ] Configure pages to be prefetched instead of everything loading first time: https://github.com/nuxt/nuxt.js/issues/1838
 - [ ] convert all event names to kebab-case. https://vuejs.org/v2/guide/components-custom-events.html
    V-on event listeners inside DOM templates will be automatically transformed to lowercase (due to HTML’s case-insensitivity), so v-on:myEvent would become v-on:myevent – making myEvent impossible to listen to.
 - [x] Add like button to pages
