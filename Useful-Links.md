@@ -69,3 +69,6 @@ https://www.npmjs.com/package/debug
 * Examples: DEBUG=app* 
   - this would enable debugging for all loggers whose names start with app:*
 * Config is stored in localStorage so if you make changes to it be sure to clear out localStorage or follow instructions outlined in homepage of module 
+
+For server side logging you can use this module:
+* https://www.npmjs.com/package/consola
