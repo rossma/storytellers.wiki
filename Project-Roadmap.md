@@ -33,6 +33,7 @@ the link it publishes to add the index
 - [x] add user profile summary to side bar drawer
 - [x] add side bar state to vuex store
 - [x] add firebase-admin to the server bundle of the app and refactor the server middleware so that on page reload the server code would validate the token in cookie using firebase admin and set the user in vuex store. This requires configuring webpack settings in nuxt.config so that firebase code is different depending on if called from web (firebase app) or from server (firebase admin).  
+- [ ] remove the need for EventBus in most cases, if not all
 - [ ] convert all event names to kebab-case. https://vuejs.org/v2/guide/components-custom-events.html
    V-on event listeners inside DOM templates will be automatically transformed to lowercase (due to HTML’s case-insensitivity), so v-on:myEvent would become v-on:myevent – making myEvent impossible to listen to.
 - [x] Add like button to pages
