@@ -111,5 +111,6 @@ Useful resources:
 * https://developers.google.com/web/progressive-web-apps/
 * https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
 * https://developers.google.com/web/tools/workbox/
+* https://developers.google.com/web/tools/chrome-devtools/progressive-web-apps
 
 The storytellers application uses the PWA NUXT module (https://pwa.nuxtjs.org/) to easily support PWA features. There is also a NUXT PWA template to reference: https://github.com/nuxt-community/pwa-template
