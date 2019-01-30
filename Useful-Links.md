@@ -108,8 +108,8 @@ You can run eslint commands to check and fix problems and you can also install p
 
 ## PWA - Progressive Web Apps
 Useful resources: 
-* https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
+* https://developers.google.com/web/progressive-web-apps/
 * https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
 * https://developers.google.com/web/tools/workbox/
 
-The storytellers application uses the PWA NUXT module (https://pwa.nuxtjs.org/) to easily support PWA features. There is also a NUXT PWA template to reference: https://github.com/nuxt-community/pwa-template/blob/master/template/nuxt.config.js  
+The storytellers application uses the PWA NUXT module (https://pwa.nuxtjs.org/) to easily support PWA features. There is also a NUXT PWA template to reference: https://github.com/nuxt-community/pwa-template
