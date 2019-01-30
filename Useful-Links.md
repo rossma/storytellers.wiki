@@ -58,8 +58,36 @@ Example using firestore-import-export:
 `firestore-import --accountCredentials <path_to_service-account-credentials.json> --backupFile <path_to_backup_file.json> --prettyPrint`
 
 ## Performance Test Tools
-* Lighthouse - https://developers.google.com/web/tools/lighthouse/
-* Webpage Test - https://www.webpagetest.org/
+
+### Lighthouse
+https://developers.google.com/web/tools/lighthouse/
+
+Lighthouse is an open-source, automated tool for improving the quality of web pages. You can run it against any web page, public or requiring authentication. It has audits for performance, accessibility, progressive web apps, and more.
+
+You can run Lighthouse in Chrome DevTools, from the command line, or as a Node module. You give Lighthouse a URL to audit, it runs a series of audits against the page, and then it generates a report on how well the page did. From there, use the failing audits as indicators on how to improve the page. Each audit has a reference doc explaining why the audit is important, as well as how to fix it.
+
+#### node module
+https://www.npmjs.com/package/lighthouse
+
+* Requires installation of Google Chrome for Desktop and Node
+* npm install -g lighthouse
+* To see audit options: lighthouse --help
+* To run an audit: lighthouse <url>
+* Lighthouse can produce a report as JSON or HTML. Specify output format and save report to specific location: lighthouse --output html --output-path ./report.html
+* Run analysis and view report in browser: lighthouse <url> view
+
+Online Viewer
+Running Lighthouse with the --output=json flag generates a json dump of the run. You can view this report online by visiting https://googlechrome.github.io/lighthouse/viewer/ and dragging the file onto the app. You can also use the "Export" button from the top of any Lighthouse HTML report and open the report in the Lighthouse Viewer.
+
+Test behind authentication
+https://github.com/GoogleChrome/lighthouse/issues/1418
+
+/path/to/chrome --remote-debugging-port=9222 # login to your app
+lighthouse --port=9222 --disable-storage-reset https://url-to-your-app.com
+
+
+### Webpage Test
+https://www.webpagetest.org/
 
 ## Logger
 You can use the following module for enabling debugging:
