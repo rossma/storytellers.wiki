@@ -105,4 +105,10 @@ For server side logging you can use this module:
 When you create a NUXT project using their [scaffolding tool](https://github.com/nuxt/create-nuxt-app) you can choose Linting and code formatting options. This tool will create an eslintrc.js file with plugins you have chosen. For the storytellers application I chose the Prettier and Vue eslint plugins both with recommended lint rules.
 
 You can run eslint commands to check and fix problems and you can also install plugins for your IDE. In WebStorm or IntelliJ I installed ESLint plugin and then point the configuration file setting to the .eslintrc.js file in my project. Now IntelliJ also flags up any problems and I can fix it on the fly while coding.
- 
+
+## PWA - Progressive Web Apps
+Useful resources: 
+* https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
+* https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API
+
+The storytellers application uses the PWA NUXT module (https://pwa.nuxtjs.org/) to easily support PWA features. There is also a NUXT PWA template to reference: https://github.com/nuxt-community/pwa-template/blob/master/template/nuxt.config.js  
