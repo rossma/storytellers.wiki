@@ -119,3 +119,8 @@ The storytellers application uses the PWA NUXT module (https://pwa.nuxtjs.org/) 
 Firebase Console has Analytics you can set up for iOS / Android or Unity applications. To setup for web application you can use Google Analytics: https://analytics.google.com/analytics/
 
 Here's a link that can be used to start monitoring your web application in Google Analytics as well as linking it to your Firebase project: https://support.google.com/analytics/answer/2587086?hl=en  
+
+## Firestore Design Considerations
+### Storing Keywords / Tags
+Firestore as the ability to query for elements within arrays using the new "array-contains" feature. This means you can keep your elements as an array, and easily query:
+* https://firebase.googleblog.com/2018/08/better-arrays-in-cloud-firestore.html
