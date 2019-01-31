@@ -114,3 +114,8 @@ Useful resources:
 * https://developers.google.com/web/tools/chrome-devtools/progressive-web-apps
 
 The storytellers application uses the PWA NUXT module (https://pwa.nuxtjs.org/) to easily support PWA features. There is also a NUXT PWA template to reference: https://github.com/nuxt-community/pwa-template
+
+## Analytics
+Firebase Console has Analytics you can set up for iOS / Android or Unity applications. To setup for web application you can use Google Analytics: https://analytics.google.com/analytics/
+
+Here's a link that can be used to start monitoring your web application in Google Analytics as well as linking it to your Firebase project: https://support.google.com/analytics/answer/2587086?hl=en  
