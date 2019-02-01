@@ -11,7 +11,6 @@
 the link it publishes to add the index
 - [ ] Add a list of preview images for collaborations under the main story page panel
 - [ ] fix problem with small images and generating thumbs...image becomes blurred
-- [ ] update firebase functions to use ES6 features
 - [ ] remove toastr and add own service that displays vuetify snackbox
 - [ ] Add tests cases 
 - [x] connect.session() MemoryStore is not designed for production. 
@@ -34,6 +33,8 @@ the link it publishes to add the index
   * [#16](https://github.com/rossma/storytellers/issues/16)
 - [ ] Add search bar to the main home page to search on keywords, authors, etc
   * [#15](https://github.com/rossma/storytellers/issues/15)
+- [ ] update Firebase functions to use ES6 features
+  * [21](https://github.com/rossma/storytellers/issues/21)
 
 # 1.0.0-alpha.5
 
