@@ -126,6 +126,7 @@ Firestore as the ability to query for elements within arrays using the new "arra
 * https://firebase.googleblog.com/2018/08/better-arrays-in-cloud-firestore.html
 
 ## Cache
+### Session Store
 The following error message occurs on the Heroku server:
 * connect.session() MemoryStore is not designed for production. 
 
