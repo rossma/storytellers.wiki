@@ -124,3 +124,12 @@ Here's a link that can be used to start monitoring your web application in Googl
 ### Storing Keywords / Tags
 Firestore as the ability to query for elements within arrays using the new "array-contains" feature. This means you can keep your elements as an array, and easily query:
 * https://firebase.googleblog.com/2018/08/better-arrays-in-cloud-firestore.html
+
+## Cache
+The following error message occurs on the Heroku server:
+* connect.session() MemoryStore is not designed for production. 
+
+For my playground purposes I can ignore this but to use in production I would need to choose a session store: 
+  * https://github.com/expressjs/session#compatible-session-stores
+  * memcache seems to fit for my purposes and seems easy enough to setup in heroku. To add an addon (even if free) in Heroku I need to verify my account by adding a credit card details. 
+  * https://devcenter.heroku.com/articles/expressjs-memcache#adding-caching-to-express
