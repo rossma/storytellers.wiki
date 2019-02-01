@@ -1,9 +1,7 @@
 # 1.0.0-alpha.x
 
 ## Planned release: xxx xxxx
-- [ ] Allow a users profile to be private or public
 - [ ] Allow for users to follow other users
-- [ ] Allow ability to add tags / keywords to story
 - [ ] Allow ability to create groups (public/invite only) and have members join them
 - [ ] Allow ability to create challenges / events
 - [ ] Invite others to collaborate in creating story
@@ -23,6 +21,19 @@ the link it publishes to add the index
   * https://devcenter.heroku.com/articles/expressjs-memcache#adding-caching-to-express
 - [ ] Add listener in backend functions project that updates all collections when common fields like user display name changes
 - [ ] Configure pages to be prefetched instead of everything loading first time: https://github.com/nuxt/nuxt.js/issues/1838
+
+# [1.0.0-alpha.6](https://github.com/rossma/storytellers/projects/2)
+
+## Planned release: March 2019
+- [ ] Allow a users profile to be private or public
+- [x] Allow ability to add tags / keywords to published pages 
+  * [#14](https://github.com/rossma/storytellers/issues/14)
+- [x] Configure PWA module
+  * [#18](https://github.com/rossma/storytellers/issues/18) 
+- [x] Lint and prettier cleanup in UI project
+  * [#16](https://github.com/rossma/storytellers/issues/16)
+- [ ] Add search bar to the main home page to search on keywords, authors, etc
+  * [#15](https://github.com/rossma/storytellers/issues/15)
 
 # 1.0.0-alpha.5
 
