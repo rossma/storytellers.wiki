@@ -1,26 +1,3 @@
-# 1.0.0-alpha.x
-
-## Planned release: xxx xxxx
-- [ ] Allow for users to follow other users
-- [ ] Allow ability to create groups (public/invite only) and have members join them
-- [ ] Allow ability to create challenges / events
-- [ ] Invite others to collaborate in creating story
-  * Author should be able to edit a page attribute after it has been published by "unlocking" it. When this is done other users can upload media files for it. 
-  * Authors can choose to lock a page once unlocked preventing anymore users collaborating
-  * When you unlock a story you can also set a time and date as for how long it stays open for -- useful for when creating events / challenges?
-the link it publishes to add the index
-- [ ] Add a list of preview images for collaborations under the main story page panel
-- [ ] fix problem with small images and generating thumbs...image becomes blurred
-- [ ] remove toastr and add own service that displays vuetify snackbox
-- [ ] Add tests cases 
-- [x] connect.session() MemoryStore is not designed for production. 
-  * For my purposes I can ignore this but to use in production I would need to choose a session store.
-  * https://github.com/expressjs/session#compatible-session-stores
-  * memcache seems to fit for my purposes and seems easy enough to setup in heroku. To add an addon (even if free) in Heroku I need to verify my account by adding a credit card details. 
-  * https://devcenter.heroku.com/articles/expressjs-memcache#adding-caching-to-express
-- [ ] Add listener in backend functions project that updates all collections when common fields like user display name changes
-- [ ] Configure pages to be prefetched instead of everything loading first time: https://github.com/nuxt/nuxt.js/issues/1838
-
 # [1.0.0-alpha.6](https://github.com/rossma/storytellers/projects/2)
 
 ## Planned release: March 2019
