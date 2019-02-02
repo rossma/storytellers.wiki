@@ -134,3 +134,8 @@ For my playground purposes I can ignore this but to use in production I would ne
   * https://github.com/expressjs/session#compatible-session-stores
   * memcache seems to fit for my purposes and seems easy enough to setup in heroku. To add an addon (even if free) in Heroku I need to verify my account by adding a credit card details. 
   * https://devcenter.heroku.com/articles/expressjs-memcache#adding-caching-to-express
+
+## Licensing
+### [Creative Commons](https://creativecommons.org/)
+Creative Commons helps you legally share your knowledge and creativity to build a more equitable, accessible, and innovative world. We unlock the full potential of the internet to drive a new era of development, growth and productivity.
+
