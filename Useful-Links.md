@@ -139,3 +139,8 @@ For my playground purposes I can ignore this but to use in production I would ne
 ### [Creative Commons](https://creativecommons.org/)
 Creative Commons helps you legally share your knowledge and creativity to build a more equitable, accessible, and innovative world. We unlock the full potential of the internet to drive a new era of development, growth and productivity.
 
+## Enhanced eBooks in the browser
+### [epub.js](https://github.com/futurepress/epub.js/)
+Epub.js is a JavaScript library for rendering ePub documents in the browser, across many devices.
+
+Epub.js provides an interface for common ebook functions (such as rendering, persistence and pagination) without the need to develop a dedicated application or plugin.
