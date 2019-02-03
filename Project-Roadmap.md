@@ -8,7 +8,7 @@
   * [#18](https://github.com/rossma/storytellers/issues/18) 
 - [x] Lint and prettier cleanup in UI project
   * [#16](https://github.com/rossma/storytellers/issues/16)
-- [ ] Add search bar to the main home page to search on keywords, authors, etc
+- [x] Add search bar to the main home page to search on keywords, authors, etc
   * [#15](https://github.com/rossma/storytellers/issues/15)
 - [ ] update Firebase functions to use ES6 features
   * [21](https://github.com/rossma/storytellers/issues/21)
