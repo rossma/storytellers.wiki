@@ -144,3 +144,13 @@ Creative Commons helps you legally share your knowledge and creativity to build 
 Epub.js is a JavaScript library for rendering ePub documents in the browser, across many devices.
 
 Epub.js provides an interface for common ebook functions (such as rendering, persistence and pagination) without the need to develop a dedicated application or plugin.
+
+## Rich Text editor
+### [Quilljs](https://quilljs.com/)
+Quilljs is a free, open source WYSIWYG editor built for the modern web.
+
+Getting start I am using the [vue-quill-editor](https://github.com/surmon-china/vue-quill-editor) even though it seems maintenance has stopped on this things. I just want to get it to work for now. 
+
+Speaking of which, getting it to work:
+https://github.com/surmon-china/vue-quill-editor/issues/171
+
