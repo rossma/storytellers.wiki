@@ -155,3 +155,16 @@ Getting start I am using the [vue-quill-editor](https://github.com/surmon-china/
 Speaking of which, getting it to work:
 https://github.com/surmon-china/vue-quill-editor/issues/171
 
+## ES Modules (ESM)
+An ES6 module is a file containing JS code. There’s no special module keyword; a module mostly reads just like a script. There are two differences.
+
+* ES6 modules are automatically strict-mode code, even if you don’t write "use strict"; in them.
+* You can use import and export in modules.
+
+### Importing
+Importing modules
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import
+
+### NUXT
+NUXT from 2.4 now fully supports ES Modules, you can now use export/import syntax in nuxt.config.js, serverMiddleware and modules. However if you use node to run your server than it won't work because node.js doesn't fully support ESM. To get your NUXT app working with ESM Modules you would need to preload the ESM module:
+* https://nodejs.org/api/cli.html#cli_r_require_module
