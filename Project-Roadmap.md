@@ -1,7 +1,13 @@
+# [1.0.0-alpha.7](https://github.com/rossma/storytellers/projects/3)
+
+## Planned release: June 2019
+- [ ] Allow a users profile to be private or public
+- [ ] update Firebase functions to use ES6 features
+
 # [1.0.0-alpha.6](https://github.com/rossma/storytellers/projects/2)
 
 ## Planned release: March 2019
-- [ ] Allow a users profile to be private or public
+- [x] Provide RichText support when uploading content
 - [x] Allow ability to add tags / keywords to published pages 
   * [#14](https://github.com/rossma/storytellers/issues/14)
 - [x] Configure PWA module
@@ -10,8 +16,6 @@
   * [#16](https://github.com/rossma/storytellers/issues/16)
 - [x] Add search bar to the main home page to search on keywords, authors, etc
   * [#15](https://github.com/rossma/storytellers/issues/15)
-- [ ] update Firebase functions to use ES6 features
-  * [21](https://github.com/rossma/storytellers/issues/21)
 
 # 1.0.0-alpha.5
 
