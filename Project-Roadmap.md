@@ -8,6 +8,7 @@
 
 ## Planned release: March 2019
 - [x] Provide RichText support when uploading content
+  * [#33](https://github.com/rossma/storytellers/issues/33)
 - [x] Allow ability to add tags / keywords to published pages 
   * [#14](https://github.com/rossma/storytellers/issues/14)
 - [x] Configure PWA module
