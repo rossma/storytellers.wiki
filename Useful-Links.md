@@ -192,3 +192,10 @@ nuxt.config.js
     extend(config, { isDev, isClient }) {
       config.resolve.alias["vue"] = "vue/dist/vue.common";
 
+## Typescript support
+https://nuxtjs.org/guide/typescript/
+
+### Prerequisites
+* [Vue property decorator](https://github.com/kaorun343/vue-property-decorator)
+* [Vue class component](https://github.com/vuejs/vue-class-component)
+  * [Javascript decorators](https://github.com/tc39/proposal-decorators)
