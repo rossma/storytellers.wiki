@@ -199,3 +199,9 @@ https://nuxtjs.org/guide/typescript/
 * [Vue property decorator](https://github.com/kaorun343/vue-property-decorator)
 * [Vue class component](https://github.com/vuejs/vue-class-component)
   * [Javascript decorators](https://github.com/tc39/proposal-decorators)
+
+## Errors
+### System file watch limit
+Error: ENOSPC: System limit for number of file watchers reached, watch '/<path>/node_modules/@nuxt/vue-app/template'
+
+https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers#the-technical-details
