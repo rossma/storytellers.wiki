@@ -195,6 +195,8 @@ nuxt.config.js
 ## Typescript support
 https://nuxtjs.org/guide/typescript/
 
+I might want to revisit this again but my first attempt ended in failure. I spent a couple of days trying to get the project to compile in TS. A few things I learnt along the way, something to remember when running the app using node (nodemon -r esm server/index.ts --watch server / nodemon server/index.ts --watch server) node uses commonjs on server side and therefore I set the mode in tsconfig to commonjs but then was getting other errors about importing modules, whereas most examples use esnext...which gives me other issues when running in node like above and not the nuxt script. 
+
 ### Prerequisites
 * [Vue property decorator](https://github.com/kaorun343/vue-property-decorator)
 * [Vue class component](https://github.com/vuejs/vue-class-component)
