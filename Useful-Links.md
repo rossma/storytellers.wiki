@@ -207,3 +207,12 @@ I might want to revisit this again but my first attempt ended in failure. I spen
 Error: ENOSPC: System limit for number of file watchers reached, watch '/<path>/node_modules/@nuxt/vue-app/template'
 
 https://github.com/guard/listen/wiki/Increasing-the-amount-of-inotify-watchers#the-technical-details
+
+## Firestore
+### Transactions and batched writes
+https://firebase.google.com/docs/firestore/manage-data/transactions
+
+* Updating data with transactions
+  * Set of read and write operations
+* Batched writes
+  * Only write operations
