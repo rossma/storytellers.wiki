@@ -126,6 +126,49 @@ Here's a link that can be used to start monitoring your web application in Googl
 Firestore as the ability to query for elements within arrays using the new "array-contains" feature. This means you can keep your elements as an array, and easily query:
 * https://firebase.googleblog.com/2018/08/better-arrays-in-cloud-firestore.html
 
+### Reference Data Type
+https://firebase.google.com/docs/firestore/manage-data/data-types
+
+What is Firestore reference data type good for?
+https://stackoverflow.com/questions/46568850/what-is-firestore-reference-data-type-good-for
+
+It's like a foreign key. The reference attribute doesn't return the data of the reference doc though. For example, I have a list of products, with a userRef reference as one of the attributes on the product. Getting the list of products, gives me the reference of the user that created that product. But it doesn't give me the details of the user in that reference. I've used other back end as a services with pointers before that have a "populate: true" flag that gives the user details back instead of just the reference id of the user, which would be great to have here (hopefully a future improvement).
+
+Below is some example code that I used to set the reference as well as get the collection of products list then get the user details from the user reference id given.
+
+Set a reference on a collection:
+
+`let data = {`
+  `name: 'productName',`
+  `size: 'medium',`
+  `userRef: db.doc('users/' + firebase.auth().currentUser.uid)`
+`};`
+`db.collection('products').add(data);`
+
+Get a collection (products) and all references on each document (user details):
+
+`db.collection('products').get()`
+    `.then(res => {`
+      `vm.mainListItems = [];`
+      `res.forEach(doc => {`
+        `let newItem = doc.data();`
+        `newItem.id = doc.id;`
+        `if (newItem.userRef) {`
+          `newItem.userRef.get()`
+          `.then(res => { `
+            `newItem.userData = res.data() `
+            `vm.mainListItems.push(newItem);`
+          `})`
+          `.catch(err => console.error(err));`
+        `} else {`
+          `vm.mainListItems.push(newItem);  `
+        `}`
+
+      `});`
+    `})`
+    `.catch(err => { console.error(err) });`
+
+
 ## Cache
 ### Session Store
 The following error message occurs on the Heroku server:
