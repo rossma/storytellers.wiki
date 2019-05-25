@@ -259,3 +259,24 @@ https://firebase.google.com/docs/firestore/manage-data/transactions
   * Set of read and write operations
 * Batched writes
   * Only write operations
+
+## Vuetify
+### Stylus
+
+If you follow the below instructions here are things to keep in mind:
+https://vuetifyjs.com/en/framework/theme#modifying-stylus-variables
+
+* What the above does is copy vuetify css into you page so if you view your source you will see 100+ lines of vuetify css. But what it means is you can use Vuetify classes in your plan html elements, ex: class=".primary" 
+
+* Mentioned you can import the following in your index.js or in my case a layout page you add this (not sure what this is for cause the above pulls everything in anyway): 
+  * import 'vuetify/dist/vuetify.min.css'. 
+
+* You can or as a variable inside your custom css, if you look at the page source you will see it declares in the same way:
+.header .v-icon {
+  color: var(--v-primary-base);
+}
+
+* As mentioned in the docs you can override stylus variable, as long as you declare them before the import, inside app.styl:
+$body-font-family = 'Open Sans'
+$alert-font-size = 18px
+@import '~vuetify/src/stylus/main'
