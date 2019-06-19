@@ -8,7 +8,7 @@ https://github.com/futurepress/epub.js/blob/master/documentation/md/API.md
 ## Updating to 0.3 from 0.2
 https://github.com/futurepress/epub.js/wiki/Updating-to-v0.3-from-v0.2
 
-# Official examples
+## Official examples
 https://github.com/futurepress/epub.js/tree/master/examples
 
 # nuxt.config.js
