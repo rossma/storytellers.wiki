@@ -56,7 +56,7 @@ Example using firestore-import-export:
 
 `firestore-export --accountCredentials <path_to_service-account-credentials.json> --backupFile <path_to_backup_file.json> --prettyPrint`
 
-`firestore-import --accountCredentials <path_to_service-account-credentials.json> --backupFile <path_to_backup_file.json> --prettyPrint`
+`firestore-import --accountCredentials <path_to_service-account-credentials.json> --backupFile <path_to_backup_file.json>`
 
 ## Performance Test Tools
 
