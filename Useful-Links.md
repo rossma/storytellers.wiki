@@ -280,3 +280,9 @@ https://vuetifyjs.com/en/framework/theme#modifying-stylus-variables
 $body-font-family = 'Open Sans'
 $alert-font-size = 18px
 @import '~vuetify/src/stylus/main'
+
+# Firebase functions
+## Node 8 
+Example source: https://github.com/firebase/functions-samples/tree/Node-8
+
+Different export styles used in Node: https://gist.github.com/kimmobrunfeldt/10848413
