@@ -292,4 +292,6 @@ https://linusborg.github.io/portal-vue/
 
 PortalVue is a set of two components that allow you to render a component's template (or a part of it) anywhere in the document - even outside the part controlled by your Vue App!
 
-I was getting rendering issues in the contribution modal dialog rerendering the dialog, but when I moved the component outside all the parent divs then this solved it. 
+# Force rerender/rebuild component
+Sometimes you want a component to be recreated and all lifecycle methods to be called. To do this you can assign a key to the component and then when you want to reconstruct it you assign a unique key
+https://michaelnthiessen.com/force-re-render
