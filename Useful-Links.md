@@ -286,3 +286,10 @@ $alert-font-size = 18px
 Example source: https://github.com/firebase/functions-samples/tree/Node-8
 
 Different export styles used in Node: https://gist.github.com/kimmobrunfeldt/10848413
+
+# PortalVue
+https://linusborg.github.io/portal-vue/
+
+PortalVue is a set of two components that allow you to render a component's template (or a part of it) anywhere in the document - even outside the part controlled by your Vue App!
+
+I was getting rendering issues in the contribution modal dialog rerendering the dialog, but when I moved the component outside all the parent divs then this solved it. 
