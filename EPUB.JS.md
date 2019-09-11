@@ -1,4 +1,7 @@
 # Docs
+## API
+http://epubjs.org/documentation/0.3/
+
 ## README
 https://github.com/futurepress/epub.js/blob/master/README.md
 
