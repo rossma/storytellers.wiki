@@ -84,4 +84,25 @@ import InlineView from 'epubjs/lib/managers/views/inline'
 new Rendition(book, {view: InlineView}) 
 
 This worked for me but when I clicked on the left nav then suddenly all the book elements were removed from the dom.
- 
+
+# Themes
+## Custom theme
+https://github.com/futurepress/epub.js/issues/452
+> Added a Themes class to handle setting the styles which you can access at rendition.themes
+
+> You can register themes
+
+> rendition.themes.register({
+>    "dark" : "themes.css",
+>     "light" : "themes.css",
+>     "tan" : "themes_tan.css"
+> });
+> Then apply the theme you want to use:
+
+> rendition.themes.apply("tan");
+> Or set font size or other css directly
+
+> rendition.themes.fontSize("140%");
+> rendition.themes.override("color", "purple");
+> Example usage is here: https://github.com/futurepress/epub.js/blob/v0.3/examples/themes.html
+
