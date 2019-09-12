@@ -77,3 +77,11 @@ var rendition = book.renderTo("viewer", {
 
 # Display
 rendition.display(3); // Display the 3rd Spine item
+
+# view : iframe vs inline
+By Default the ebook is rendered inside an iframe, i.e. view: 'iframe'. To render it inline you need to do the following:
+import InlineView from 'epubjs/lib/managers/views/inline'
+new Rendition(book, {view: InlineView}) 
+
+This worked for me but when I clicked on the left nav then suddenly all the book elements were removed from the dom.
+ 
