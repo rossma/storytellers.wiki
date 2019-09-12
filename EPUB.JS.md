@@ -106,3 +106,6 @@ https://github.com/futurepress/epub.js/issues/452
 > rendition.themes.override("color", "purple");
 > Example usage is here: https://github.com/futurepress/epub.js/blob/v0.3/examples/themes.html
 
+# Hooks
+https://github.com/futurepress/epub.js/blob/master/examples/hooks.html
+
